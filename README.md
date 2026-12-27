@@ -9,9 +9,9 @@
 </div>
 
 <div style="display: flex; gap: 10px; justify-content: center; align-items: center;">
-    <img src="media/verge/decode.gif" height="220">
-    <img src="media/verge/itd.gif" height="220">
-    <img src="media/verge/cs.gif" height="220">
+    <img src="media/verge/decode.webp" height="220">
+    <img src="media/verge/itd.webp" height="220">
+    <img src="media/verge/cs.webp" height="220">
 </div>
 
 As captain of the FIRST Tech Challenge team Verge, I designed, funded, manufactured, built, and programmed 10+ unique iterations of robots across 3 seasons while managing a team of up to 24 team members and junior members. All above videos showcase completely autonomous sensor based routines programmed in Java through Android Studio. Sensors used include color, proximity, encoder, odometry, and accelerometer. Algorithims used include PID, Kalman filters, and OpenCV. Tensorflow was also used for image detection. Onshape and Fusion360 were used for full robot design including hundereds of 3D printed parts and dozens parts cut from aluminum and carbon fiber plates. Participated in 10 championships, 12 meets, 4 scrimmages, and 130+ outreach events, winning 12 awards including state titles and worlds awards across 3 years.
@@ -32,7 +32,7 @@ As captain of the FIRST Tech Challenge team Verge, I designed, funded, manufactu
 </div>
 
 <div style="display: flex; gap: 10px;">
-    <img src="media/paybridge/landing.gif" height="220">
+    <img src="media/paybridge/landing.webp" height="220">
     <img src="media/paybridge/bridge.png" height="220">
 </div>
 
@@ -139,10 +139,10 @@ DOI: [10.13140/RG.2.2.30363.58404](https://doi.org/10.13140/RG.2.2.30363.58404)
 </div>
 
 <div style="display: flex; gap: 10px;">
-    <img src="media/smart-blinds/open-close.gif" height="220">
-    <img src="media/smart-blinds/top.png" height="220">
-    <img src="media/smart-lamp/on-off.gif" height="220">
-    <img src="media/smart-lamp/device.png" height="220">
+    <img src="media/smart-blinds/open-close.webp" height="220">
+    <img src="media/smart-blinds/top.jpg" height="220">
+    <img src="media/smart-lamp/on-off.webp" height="220">
+    <img src="media/smart-lamp/device.jpg" height="220">
 </div>
 
 I engineered IoT smart blinds and smart lamp systems using ESP32 microcontrollers, a NEMA17 stepper motor, an L298N driver module connected to the window's operating shaft via a custom 3D-printed adapter, and a 5V relay with optocoupler to switch 120V mains power to the bedlamp. The ESP32 runs C++ firmware hosting a lightweight RESTful HTTP API, enabling seamless remote control and voice integration via Apple Shortcuts and Siri.
@@ -160,9 +160,9 @@ I engineered IoT smart blinds and smart lamp systems using ESP32 microcontroller
 </div>
 
 <div style="display: flex; gap: 10px;">
-    <img src="media/macro-pad/working.gif" height="220">
-    <img src="media/macro-pad/front.png" height="220">
-    <img src="media/macro-pad/back.png" height="220">
+    <img src="media/macro-pad/working.webp" height="220">
+    <img src="media/macro-pad/front.jpg" height="220">
+    <img src="media/macro-pad/back.jpg" height="220">
 </div>
 
 I designed a Macro Pad with six programmable and hot-swappable keys as well as six RGB LED lights making for 18 total LED channels and 6 input channels to control. I achieved this by using multiple shift registers to write data to every LED channel through just a few signal pins. each key switch got its own input pin on the ESP32. I programmed Bluetooth to pair with and control the computer, but power was provided by USB. A battery pack could be attatched to use the macro pad wirelessly. The project was compatible with Windows and MacOS. I learned a lot about programming wireless protocols and designing working circuits. Careful wiring and programming was neccessary to control all 18 LED channels through the shift registers while recieving input from the key switches and maintaining the bluetooth connection. A low power mode was also programmed to save battery life.
@@ -178,9 +178,9 @@ I designed a Macro Pad with six programmable and hot-swappable keys as well as s
 </div>
 
 <div style="display: flex; gap: 10px;">
-    <img src="media/proximity/working.gif" height="220">
-    <img src="media/proximity/breadboard.png" height="220">
-    <img src="media/proximity/final.png" height="220">
+    <img src="media/proximity/working.webp" height="220">
+    <img src="media/proximity/breadboard.jpg" height="220">
+    <img src="media/proximity/final.jpg" height="220">
 </div>
 
 I designed the circuit for an IR proximity sensor that works by emitting IR light from an LED and measuring how much of that light is recieved through an IR photoresister. The more light which is reflected, the closer the target is to the sensor. I used a threshold to trigger another IR emitter to broadcast a code that would toggle my room lights on or off. I learned to properly handle the incoming signal, filter false positives, clean up the input, and map the voltage readings from the photoresister to usable distance measurement units.
@@ -196,10 +196,10 @@ I designed the circuit for an IR proximity sensor that works by emitting IR ligh
 </div>
 
 <div style="display: flex; gap: 10px;">
-    <img src="media/arduino/light.gif" height="220">
-    <img src="media/arduino/charger.png" height="220">
-    <img src="media/arduino/gate.png" height="220">
-    <img src="media/arduino/ir.png" height="220">
+    <img src="media/arduino/light.webp" height="220">
+    <img src="media/arduino/charger.jpg" height="220">
+    <img src="media/arduino/gate.jpg" height="220">
+    <img src="media/arduino/ir.jpg" height="220">
 </div>
 
 I experimented with the Arduino microcontroller board and standard electronic components like capacitors, resisters, leds, photoresistors, etc. through various projects. I designed a capacitive touch circuit, and programmed the arduino to take that input and broadcast an IR code to the lights in my room to turn them on and off. I modified a wireless charging coil to output a signal to the arduino when a phone was present infront of it, and used this information to turn my lights on when I was at my desk and put my phone on the charger, and turn the lights off when i left the room and took the phone off the charger. I also experimented with various logic gates built from logic level transistors.
@@ -216,9 +216,9 @@ I experimented with the Arduino microcontroller board and standard electronic co
 </div>
 
 <div style="display: flex; gap: 10px;">
-    <img src="media/cnc/cutting1.png" height="220">
-    <img src="media/cnc/cutting2.png" height="220">
-    <img src="media/cnc/fusion.png" height="220">
+    <img src="media/cnc/cutting1.jpg" height="220">
+    <img src="media/cnc/cutting2.jpg" height="220">
+    <img src="media/cnc/fusion.jpg" height="220">
     <img src="media/cnc/openrouter.png" height="220">
 </div>
 
@@ -239,8 +239,8 @@ I modified an old Ender 3 Pro 3D printer by removing the toolhead and heated bed
 </div>
 
 <div style="display: flex; gap: 10px;">
-    <img src="media/go-kart/driving.gif" height="220">
-    <img src="media/go-kart/cutting.png" height="220">
+    <img src="media/go-kart/driving.webp" height="220">
+    <img src="media/go-kart/cutting.jpg" height="220">
 </div>
 
 I designed a go-kart on Fusion 360 around the Predator 212cc engine. With a team of a few friends, we processed steel tubing by cutting, grinding, and welding it into a chassis. We then added steering, pedals, brakes, wheels, and decorations. We successfully drove the go-kart through the 4+ mile path of our homecoming parade. We experimented with various carburetors, jets, clutches, and brakes before coming up with out final prototype. Currently we are remaking the go-kart with improved aesthetics, stronger brakes, and an optimized engine configuration.
